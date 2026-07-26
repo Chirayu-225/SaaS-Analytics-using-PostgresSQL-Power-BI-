@@ -171,3 +171,15 @@ Get Data → PostgreSQL → `localhost` / `saas_analytics` → select the 5 `vw_
 **Why synthetic data?** No public SaaS event-log dataset exists at the right granularity. Generating it gives full control over schema, messiness injection, and causal signal (activation → retention) — and demonstrates that understanding what realistic data looks like is itself an analytical skill.
 
 **Why Power BI over Streamlit?** This is an analytics-impact project, not a web app. Power BI's stakeholder-facing visual storytelling is on-genre for the use case. The heavy analytical work stays in SQL where it belongs.
+
+## Dashboard and Database Snippets
+
+1. <img width="788" height="536" alt="image" src="https://github.com/user-attachments/assets/a24f00e7-f6f6-408e-a2fe-75eb848d4009" />
+2. <img width="793" height="776" alt="image" src="https://github.com/user-attachments/assets/3ee5f84a-68e9-4ae2-9a31-ef6e70277d6e" />
+3. <img width="1870" height="785" alt="image" src="https://github.com/user-attachments/assets/3ecd5ecf-6c90-4b39-93e9-4ec72264d315" />
+4. <img width="1870" height="788" alt="image" src="https://github.com/user-attachments/assets/0b9ae1bb-c9ce-4373-9f3a-efad3e547596" />
+5. <img width="1867" height="779" alt="image" src="https://github.com/user-attachments/assets/fb7d8dac-dcfc-49f2-8361-18bc840f8e80" />
+
+
+
+
