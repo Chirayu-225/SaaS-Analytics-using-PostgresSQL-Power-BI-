@@ -17,7 +17,8 @@ saas-product-analytics/
 │   ├── users.csv
 │   ├── events.csv
 │   └── subscriptions.csv
-└── README.md
+|└── README.md
+|└── Dashboard.pbix (Power-BI file) 
 ```
 
 ---
