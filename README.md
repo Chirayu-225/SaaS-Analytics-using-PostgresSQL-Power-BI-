@@ -175,29 +175,56 @@ Get Data → PostgreSQL → `localhost` / `saas_analytics` → select the 5 `vw_
 ## Dashboard and Database Snippets
 
 
-1.
-    <img width="788" height="536" alt="image" src="https://github.com/user-attachments/assets/a24f00e7-f6f6-408e-a2fe-75eb848d4009" />
+<img width="788" height="536" alt="image" src="https://github.com/user-attachments/assets/a24f00e7-f6f6-408e-a2fe-75eb848d4009" />
 
 
 
-2.
-   <img width="793" height="776" alt="image" src="https://github.com/user-attachments/assets/3ee5f84a-68e9-4ae2-9a31-ef6e70277d6e" />
+<img width="793" height="776" alt="image" src="https://github.com/user-attachments/assets/3ee5f84a-68e9-4ae2-9a31-ef6e70277d6e" />
 
 
 
-3.
-   <img width="1870" height="785" alt="image" src="https://github.com/user-attachments/assets/3ecd5ecf-6c90-4b39-93e9-4ec72264d315" />
+<img width="1870" height="785" alt="image" src="https://github.com/user-attachments/assets/3ecd5ecf-6c90-4b39-93e9-4ec72264d315" />
 
 
 
-4.
-   <img width="1870" height="788" alt="image" src="https://github.com/user-attachments/assets/0b9ae1bb-c9ce-4373-9f3a-efad3e547596" />
+<img width="1870" height="788" alt="image" src="https://github.com/user-attachments/assets/0b9ae1bb-c9ce-4373-9f3a-efad3e547596" />
 
 
 
-5.
-    <img width="1867" height="779" alt="image" src="https://github.com/user-attachments/assets/fb7d8dac-dcfc-49f2-8361-18bc840f8e80" />
+<img width="1867" height="779" alt="image" src="https://github.com/user-attachments/assets/fb7d8dac-dcfc-49f2-8361-18bc840f8e80" />
 
+## Insights 
 
+- Funnel Analysis
 
+Only 12% of signups ever convert to a paid plan — the funnel leaks heavily at every stage
+Biggest single drop-off is at onboarding: 37% of users who sign up never complete it
+Referral is the highest quality channel — 83% onboarding conversion vs paid_ads at 51%, and 46% upgrade rate vs paid_ads at 28%
+Paid ads brings the most volume (1,937 signups) but the worst quality — lowest onboarding and upgrade rates of all channels
+Implication: Reallocate budget from paid_ads toward referral incentive programs
+
+- Retention Cohorts
+
+Average Month-1 retention is 60% — 4 in 10 users who signed up don't come back after their first month
+By Month-3 retention drops to 18% — the product loses 70% of its users within the first quarter
+By Month-6 only 5% remain active — classic SaaS early churn problem
+All 13 cohorts follow the same decay curve — the problem is structural, not seasonal
+Implication: The product has an activation and habit-formation problem, not an acquisition problem
+
+- Feature Adoption
+
+Users who activate the core feature have 41% 90-day retention vs 26% for non-activated users — a 60% lift
+Activated users average 9.7 logins vs 4.3 — more than double the engagement depth
+Activated users stay active for 61 days on average vs 23 days — nearly 3x longer
+33% of activated users upgrade to paid vs 0% of non-activated users
+Feature activation is the single strongest predictor of retention, engagement, and revenue
+Implication: The entire onboarding flow should be redesigned around getting users to activate the core feature as fast as possible — this is the "aha moment"
+
+- Churn Risk & North Star Metric
+
+NSM (Monthly Activated MAU) grew from 30 in July 2025 to a peak of 776 — 25x growth in 12 months
+MoM growth slowed from +700% early stage to ~3% at maturity — expected S-curve, product is approaching saturation with current acquisition rates
+3,417 High-risk free users who never activated represent a $99K revenue opportunity if 1 in 30 converts to Pro via a targeted re-engagement campaign
+Active paid users are overwhelmingly Low-risk — confirming the activation → paid → retained flywheel works once users get there
+Implication: Growth lever is no longer acquisition — it's converting the existing high-risk free user pool through activation nudges
 
