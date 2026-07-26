@@ -1,0 +1,10 @@
+# Generated data files — reproduce with generate_data.py
+data/
+Backup/
+# Power BI binary (optional to push)
+*.pbix
+
+# Python
+__pycache__/
+*.pyc
+.env
